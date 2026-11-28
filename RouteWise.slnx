@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RouteWise/RouteWise.vcxproj" Id="198c4378-87c0-4229-bd92-0ad67f9b7df0" />
+</Solution>

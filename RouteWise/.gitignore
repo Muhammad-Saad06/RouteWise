@@ -1,0 +1,4 @@
+*.exe
+*.o
+RouteWise
+RouteWise_asan

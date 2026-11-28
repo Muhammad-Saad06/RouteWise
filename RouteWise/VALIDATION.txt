@@ -1,0 +1,19 @@
+ROUTEWISE BUILD AND TEST VALIDATION
+
+Build command:
+g++ -std=c++11 -Wall -Wextra -Werror -pedantic main.cpp Member1.cpp Member2.cpp Member3.cpp -o RouteWise
+
+Result: Compiled successfully with no compiler warnings or errors.
+
+Additional runtime checks:
+- Started with the built-in four-customer, eight-parcel, eight-location sample dataset.
+- Confirmed the urgent heap selected RW1007 first because it had the highest priority.
+- Confirmed undo changed RW1007 from In Transit back to Pending and restored it to the urgent heap.
+- Confirmed hash table, BST, and AVL lookup for RW1007.
+- Confirmed BFS and DFS traversal and reachability from Warehouse to Airport.
+- Confirmed Dijkstra returned Warehouse -> City Center -> University -> Airport with total distance 14 km.
+- Confirmed Prim returned a connected minimum spanning tree with seven roads and total cost 30 km.
+- Confirmed the sorted sample insertion order produced BST height 8 and AVL height 4.
+- Ran additional memory-safety checks with AddressSanitizer and UndefinedBehaviorSanitizer while adding parcels and graph locations. No sanitizer or leak diagnostics were reported.
+
+Screenshots are intentionally left for the team to capture from the final application run and add to the screenshots folder.

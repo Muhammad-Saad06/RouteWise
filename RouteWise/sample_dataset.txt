@@ -1,0 +1,42 @@
+ROUTEWISE SAMPLE DATASET
+
+CUSTOMERS
+1001 | Ali Raza | 03001234567 | People Colony
+1002 | Sara Ahmed | 03011234567 | D Ground
+1003 | Hamza Malik | 03021234567 | Canal Road
+1004 | Ayesha Noor | 03031234567 | Susan Road
+
+PARCELS
+RW1001 | 1001 | Warehouse | Airport | 2.5 kg | priority 3 | normal
+RW1002 | 1002 | Warehouse | Hospital | 1.2 kg | priority 9 | urgent
+RW1003 | 1003 | City Center | University | 5.0 kg | priority 5 | urgent
+RW1004 | 1004 | Warehouse | Industrial Area | 7.4 kg | priority 6 | normal
+RW1005 | 1001 | University | Airport | 0.8 kg | priority 7 | urgent
+RW1006 | 1002 | City Center | Residential Area | 3.2 kg | priority 2 | normal
+RW1007 | 1003 | Warehouse | Railway Station | 4.1 kg | priority 10 | urgent
+RW1008 | 1004 | Hospital | Airport | 2.0 kg | priority 4 | normal
+
+LOCATIONS
+Warehouse
+City Center
+University
+Hospital
+Airport
+Railway Station
+Industrial Area
+Residential Area
+
+UNDIRECTED ROADS
+Warehouse | City Center | 4 km
+Warehouse | Industrial Area | 6 km
+City Center | University | 3 km
+City Center | Hospital | 5 km
+City Center | Railway Station | 4 km
+University | Airport | 7 km
+Hospital | Residential Area | 3 km
+Railway Station | Airport | 6 km
+Industrial Area | Residential Area | 5 km
+Residential Area | Airport | 8 km
+
+STARTUP BEHAVIOR
+The application loads these records automatically when it starts. All eight sample parcels are initially placed in the delivery system as pending requests. Urgent requests are selected before normal requests. Within urgent requests, larger priority values are selected first, and equal priorities use earlier arrival order.
